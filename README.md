@@ -1,6 +1,6 @@
 # makloai plugins
 
-makloai's marketplace of plugins for Claude Code and Codex.
+makloai's marketplace of plugins for Claude Code and Codex. Fecto is an SEO, AEO and GEO agent skill: it checks how Google and AI assistants (ChatGPT, Claude, Perplexity) read a site, makes the fixes as pull requests, and is paid only when the result shows up.
 
 | Plugin | What it does |
 | --- | --- |
@@ -21,6 +21,14 @@ Codex:
 codex plugin marketplace add makloai/plugins
 codex plugin add fecto@makloai
 ```
+
+Any agent that reads the open Agent Skills format (Cursor, Gemini CLI, Copilot, OpenCode and others), skills only:
+
+```
+npx skills add makloai/plugins
+```
+
+Most Fecto skills also need the Fecto MCP server: `https://fecto.ai/api/mcp`.
 
 Each plugin's README covers its setup after install.
 
