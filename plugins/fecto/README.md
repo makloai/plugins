@@ -30,6 +30,7 @@ Or open fecto.ai, check your site and pick your agent: it opens with Fecto's ins
 - `fecto:fix-site`: check a site, agree one result with the owner, and work toward it one pull request at a time.
 - `fecto:read-existing-data`: read existing accessible traffic, search, enquiry, booking or sales reports locally before recommending a goal. Uses connected tools, existing reports or exports; no new tracking integration required.
 - `fecto:connect-events`: optional. Count bookings, orders or sign-ups from your backend instead of the tag: the agent adds signed events in your repo, tests without counting, and verifies real receipts. You configure the backend key privately.
+- `fecto:agent-actions`: let AI assistants book, check times or ask for a quote on your site, not just find it. The agent builds each action from what the site already does (its own code, Cal.com, Calendly, Acuity or its form), Fecto tests it in a mode that changes nothing, and you say yes before anything goes live.
 - `fecto:ai-search`: get a site read and recommended by ChatGPT, Claude, Perplexity, Gemini and Google's AI answers. Reads Search Console on your computer.
 - `fecto:campaign-page`: a page in your own site for one promotion, ad, email or post, with a tracked link per place you post it, and how many visits and enquiries it brought.
 - `fecto:get-mentioned`: get listed on the review sites, directories and "best of" pages AI search cites for your buyers' questions. Your agent asks AI search itself; Fecto checks each listing and charges only for ones it finds live.
@@ -71,7 +72,7 @@ The Fecto tag counts your results by default, and nothing more is needed. If you
 The skills Fecto serves (everything except `dashboard`) are public outlines: what each is for, how to connect and what it never does. The full steps come from the Fecto MCP server's `get_skill` once the agent is signed in. Regenerate the outlines from the live server:
 
 ```
-for n in fix-site read-existing-data connect-events move-to-code ai-search campaign-page get-mentioned; do curl -sf https://fecto.ai/skills/$n.md > plugins/fecto/skills/$n/SKILL.md; done
+for n in fix-site read-existing-data connect-events agent-actions move-to-code ai-search campaign-page get-mentioned; do curl -sf https://fecto.ai/skills/$n.md > plugins/fecto/skills/$n/SKILL.md; done
 ```
 
 `dashboard` runs on the owner's computer without Fecto, so it ships in full here.
